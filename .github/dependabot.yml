@@ -1,0 +1,14 @@
+# Security updates only: Dependabot opens one grouped pull request per ecosystem
+# when a dependency has a known CVE. Routine version bumps are turned off (limit 0).
+version: 2
+updates:
+  - package-ecosystem: gomod
+    directories:
+      - '/'
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    groups:
+      security:
+        applies-to: security-updates
+        patterns: ['*']
